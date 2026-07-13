@@ -1,0 +1,28 @@
+# Web framework & server
+fastapi>=0.104.1
+uvicorn[standard]>=0.24.0
+python-multipart>=0.0.6
+python-socketio>=5.11.0
+
+# Configuration & validation
+pydantic[email]>=2.9.0
+pydantic-settings>=2.3.0
+python-dotenv>=1.0.0
+
+# Supabase PostgREST access via HTTP (no direct DB password needed)
+httpx>=0.25.1
+
+# Auth (JWT + password hashing)
+PyJWT>=2.8.0
+bcrypt>=4.0.0
+
+# PDF processing
+pdfplumber>=0.10.3
+Pillow>=10.1.0
+
+# LLM (OpenAI invoice extraction)
+openai>=1.12.0
+
+# Testing
+pytest>=7.4.3
+pytest-asyncio>=0.21.1

@@ -1,0 +1,5 @@
+f = open('/var/www/ics/patches/start.sh')
+c = f.read()
+f.close()
+i = c.find('location /ics {')
+print(repr(c[i:i+500]))

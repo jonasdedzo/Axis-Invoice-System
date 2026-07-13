@@ -1,0 +1,291 @@
+/*
+ * theme-override.css
+ * Dark / Light mode CSS variable overrides for ICS.
+ * Matches Axis [data-theme='dark'] and [data-theme='light'] palette.
+ * Injected via nginx sub_filter into every ICS HTML page.
+ */
+
+/* ── DARK MODE ─────────────────────────────────────────────────────────── */
+[data-theme='dark'],
+html.dark {
+  /* Backgrounds - Axis dark palette */
+  --background:        #0a0e1a;
+  --foreground:        #f0f2f5;
+
+  /* Surface / Card */
+  --surface:           #161d2f;
+  --surface-elevated:  #1a2035;
+  --surface-hover:     #1e2845;
+  --card:              #161d2f;
+  --card-foreground:   #f0f2f5;
+  --popover:           #161d2f;
+  --popover-foreground:#f0f2f5;
+
+  /* Primary brand (ICS cyan) */
+  --primary:           #06b6d4;
+  --primary-hover:     #22d3ee;
+  --primary-light:     rgba(6, 182, 212, 0.15);
+  --primary-dark:      #0891b2;
+  --primary-foreground:#ffffff;
+  --primary-gradient:  linear-gradient(135deg, #06b6d4 0%, #6366f1 100%);
+
+  /* Accents */
+  --accent-blue:       #60a5fa;
+  --accent-cyan:       #22d3ee;
+  --accent-purple:     #a78bfa;
+  --accent-green:      #34d399;
+  --accent-orange:     #fbbf24;
+  --accent-red:        #f87171;
+
+  /* Text */
+  --text-primary:      #f0f2f5;
+  --text-secondary:    #94a3b8;
+  --text-tertiary:     #64748b;
+  --text-muted:        rgba(240, 242, 245, 0.35);
+
+  /* Borders - Axis dark borders */
+  --border:            #2d3748;
+  --border-hover:      #475569;
+  --border-light:      rgba(255, 255, 255, 0.08);
+  --input-border:      #2d3748;
+
+  /* Inputs */
+  --input:             #1a2035;
+  --input-bg:          #1a2035;
+  --input-text:        #f0f2f5;
+  --input-placeholder: #64748b;
+
+  /* Misc */
+  --muted:             #1a2035;
+  --muted-foreground:  #64748b;
+  --secondary:         #1a2035;
+  --secondary-foreground: #f0f2f5;
+  --accent:            #1a2035;
+  --accent-foreground: #f0f2f5;
+  --destructive:       #f87171;
+  --ring:              #06b6d4;
+
+  /* Shadows */
+  --shadow-sm:  0 1px 3px rgba(0, 0, 0, 0.45);
+  --shadow-md:  0 4px 12px rgba(0, 0, 0, 0.55);
+  --shadow-lg:  0 8px 30px rgba(0, 0, 0, 0.65);
+  --shadow-xl:  0 20px 25px rgba(0, 0, 0, 0.75);
+  --shadow-glow:        0 0 30px rgba(6, 182, 212, 0.2);
+  --shadow-glow-strong: 0 0 40px rgba(6, 182, 212, 0.35);
+
+  /* Sidebar */
+  --sidebar:             #161d2f;
+  --sidebar-foreground:  #f0f2f5;
+  --sidebar-primary:     #06b6d4;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent:      #1a2035;
+  --sidebar-accent-foreground: #f0f2f5;
+  --sidebar-border:      #2d3748;
+  --sidebar-ring:        #06b6d4;
+}
+
+/* ── LIGHT MODE ────────────────────────────────────────────────────────── */
+[data-theme='light'],
+html:not(.dark) {
+  /* Backgrounds - Axis light palette */
+  --background:        #f8fafc;
+  --foreground:        #0f172a;
+
+  /* Surface / Card */
+  --surface:           #ffffff;
+  --surface-elevated:  #f1f5f9;
+  --surface-hover:     #e2e8f0;
+  --card:              #ffffff;
+  --card-foreground:   #0f172a;
+  --popover:           #ffffff;
+  --popover-foreground:#0f172a;
+
+  /* Primary brand (ICS cyan) */
+  --primary:           #06b6d4;
+  --primary-hover:     #0891b2;
+  --primary-light:     rgba(6, 182, 212, 0.1);
+  --primary-dark:      #0e7490;
+  --primary-foreground:#ffffff;
+  --primary-gradient:  linear-gradient(135deg, #06b6d4 0%, #0891b2 50%, #3b82f6 100%);
+
+  /* Text */
+  --text-primary:      #0f172a;
+  --text-secondary:    #475569;
+  --text-tertiary:     #94a3b8;
+  --text-muted:        rgba(15, 23, 42, 0.4);
+
+  /* Borders */
+  --border:            rgba(6, 182, 212, 0.25);
+  --border-hover:      rgba(6, 182, 212, 0.45);
+  --border-light:      rgba(0, 0, 0, 0.08);
+  --input-border:      #e2e8f0;
+
+  /* Inputs */
+  --input:             #ffffff;
+  --input-bg:          #ffffff;
+  --input-text:        #0f172a;
+  --input-placeholder: #94a3b8;
+
+  /* Misc */
+  --muted:             #f1f5f9;
+  --muted-foreground:  #94a3b8;
+  --secondary:         #f1f5f9;
+  --secondary-foreground: #0f172a;
+  --accent:            #f1f5f9;
+  --accent-foreground: #0f172a;
+  --destructive:       #ef4444;
+  --ring:              #06b6d4;
+
+  /* Shadows */
+  --shadow-sm:  0 1px 3px rgba(0, 0, 0, 0.06);
+  --shadow-md:  0 4px 12px rgba(0, 0, 0, 0.08);
+  --shadow-lg:  0 8px 30px rgba(0, 0, 0, 0.12);
+  --shadow-xl:  0 20px 25px rgba(0, 0, 0, 0.15);
+
+  /* Sidebar */
+  --sidebar:             #ffffff;
+  --sidebar-foreground:  #0f172a;
+  --sidebar-primary:     #06b6d4;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent:      #f1f5f9;
+  --sidebar-accent-foreground: #0f172a;
+  --sidebar-border:      rgba(6, 182, 212, 0.25);
+  --sidebar-ring:        #06b6d4;
+}
+
+/* ── ELEMENT OVERRIDES ─────────────────────────────────────────────────── */
+
+/* DARK MODE: Direct color properties (not just variables) so they work
+   even if Next.js compiled CSS loads after our stylesheet */
+[data-theme='dark'] body,
+html.dark body {
+  background-color: #0a0e1a !important;
+  color: #f0f2f5 !important;
+}
+
+/* Main page backgrounds */
+[data-theme='dark'] .min-h-screen,
+[data-theme='dark'] .bg-background,
+html.dark .min-h-screen,
+html.dark .bg-background {
+  background-color: #0a0e1a !important;
+}
+
+/* Cards and surfaces */
+[data-theme='dark'] .bg-surface,
+[data-theme='dark'] .bg-card,
+[data-theme='dark'] [class*="bg-surface"],
+html.dark .bg-surface,
+html.dark .bg-card,
+html.dark [class*="bg-surface"] {
+  background-color: #161d2f !important;
+}
+
+[data-theme='dark'] .bg-surface-elevated,
+html.dark .bg-surface-elevated {
+  background-color: #1a2035 !important;
+}
+
+/* Navigation */
+[data-theme='dark'] nav,
+html.dark nav {
+  background-color: rgba(22, 29, 47, 0.85) !important;
+  border-color: #2d3748 !important;
+}
+
+/* Text colors */
+[data-theme='dark'] .text-text-primary,
+html.dark .text-text-primary {
+  color: #f0f2f5 !important;
+}
+[data-theme='dark'] .text-text-secondary,
+html.dark .text-text-secondary {
+  color: #94a3b8 !important;
+}
+[data-theme='dark'] .text-text-tertiary,
+html.dark .text-text-tertiary {
+  color: #64748b !important;
+}
+[data-theme='dark'] .text-foreground,
+html.dark .text-foreground {
+  color: #f0f2f5 !important;
+}
+
+/* Borders */
+[data-theme='dark'] .border-border,
+html.dark .border-border {
+  border-color: #2d3748 !important;
+}
+
+/* Inputs / Selects / Textareas */
+[data-theme='dark'] input,
+[data-theme='dark'] select,
+[data-theme='dark'] textarea,
+html.dark input,
+html.dark select,
+html.dark textarea {
+  background-color: #1a2035 !important;
+  color: #f0f2f5 !important;
+  border-color: #2d3748 !important;
+}
+
+[data-theme='dark'] input::placeholder,
+[data-theme='dark'] textarea::placeholder,
+html.dark input::placeholder,
+html.dark textarea::placeholder {
+  color: #64748b !important;
+}
+
+/* Select option text */
+[data-theme='dark'] option,
+html.dark option {
+  background-color: #1a2035;
+  color: #f0f2f5;
+}
+
+/* Shimmer effect in dark mode */
+[data-theme='dark'] .shimmer,
+html.dark .shimmer {
+  background: linear-gradient(90deg, #161d2f 0%, #1a2035 50%, #161d2f 100%) !important;
+}
+
+/* Status badge color fix */
+[data-theme='dark'] .bg-gray-100,
+html.dark .bg-gray-100 {
+  background-color: rgba(255,255,255,0.08) !important;
+  color: #cbd5e1 !important;
+}
+
+/* Table rows */
+[data-theme='dark'] tr:hover,
+html.dark tr:hover {
+  background-color: rgba(255,255,255,0.04) !important;
+}
+[data-theme='dark'] th,
+html.dark th {
+  background-color: #1a2035 !important;
+  color: #94a3b8 !important;
+  border-color: #2d3748 !important;
+}
+[data-theme='dark'] td,
+html.dark td {
+  border-color: #2d3748 !important;
+  color: #f0f2f5 !important;
+}
+
+/* Popover / dropdown */
+[data-theme='dark'] [role="dialog"],
+[data-theme='dark'] [role="listbox"],
+html.dark [role="dialog"],
+html.dark [role="listbox"] {
+  background-color: #161d2f !important;
+  border-color: #2d3748 !important;
+  color: #f0f2f5 !important;
+}
+
+/* LIGHT MODE: restore defaults */
+[data-theme='light'] body,
+html:not(.dark) body {
+  background-color: #f8fafc;
+  color: #0f172a;
+}
